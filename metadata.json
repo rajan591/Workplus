@@ -1,0 +1,7 @@
+{
+  "name": "Workplus Nepal",
+  "description": "Premier Abroad Job Consultant Nepal, providing expert career advisory and global placement strategy.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
